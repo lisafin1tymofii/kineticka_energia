@@ -1,0 +1,2 @@
+Meno: <VASE MENO>
+GitHub repozitar: https://github.com/<VASE_UZIVATELSKE_MENO>/kineticka-energia
